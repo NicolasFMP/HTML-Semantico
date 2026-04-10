@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    background-color: whitesmoke;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background-color: white;
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    background-color: white;
+}
+
+figure {
+  border: thin silver solid;
+  display: flex;
+  flex-flow: column;
+  padding: 5px;
+  max-width: 220px;
+  margin: auto;
+}
+
+figcaption {
+  background-color: #222222;
+  color: white;
+  font: italic smaller sans-serif;
+  padding: 3px;
+  text-align: center;
+}
+
+.posts {
+    display: flex;
+}
+
+.post-principal{
+    padding: 30px;
+}
+
+.post-principal img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.post-recente {
+    padding: 30px;
+}
+
+.post-recente div {
+    display: flex;
+    gap: 30px;
+}
+
+.post-recente img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.post-maislido {
+    padding: 30px;
+}
+
+.post-maislido img{
+    width: 220px;
+}
